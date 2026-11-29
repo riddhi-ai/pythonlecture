@@ -1,14 +1,20 @@
 #Q1. Create a Student class with a constructor
-
+from datetime import date
+from threading import Thread
+from time import sleep
 class Student:
     def __init__(self,roll_no,name):
         self.roll_no=roll_no
         self.name=name
         self.__marks = 0
 
+# Q7. Store the admission date using datetime
+        self.admission_date = date.today()
+
     def display(self):
         print("Roll Number: ", self.roll_no)
         print("Name:", self.name)
+        print("Admission Date :", self.admission_date)
 
 # Q3. Implement a getter and setter for marks
     def get_marks(self):
@@ -38,12 +44,27 @@ class Department:
     def add_student(self,student):
         self.students.append(student)
 
+#Q10. Generate a student report using a thread
+    def generate_report(self):
+        sleep(1)
+        print("Student Report")
+
+        for student in self.students:
+            student.display()
+            print("Grade:", student.calculate_grade())
+            print()
+
 
 #Q2. Create a student object and display its details
 s1= Student(101,"Riddhi")
 s2= Student(102,"Siddhi")
 s1.display()
 s2.display()
+
+
+
+
+#Q6. Handle invalid marks using exception handling
 # try:
 #     s1.set_marks(189)                 this raises an error
 # except ValueError as Error:                   
