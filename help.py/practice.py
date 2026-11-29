@@ -15,6 +15,8 @@ class Student:
         return self.__marks
 
     def set_marks(self,marks):
+        if marks < 0 or marks >100 :
+            raise ValueError ("Marks should be in the range of 1 to 100")
         self.__marks=marks
 
 # Q4. Calculate a grade using a method
@@ -42,6 +44,10 @@ s1= Student(101,"Riddhi")
 s2= Student(102,"Siddhi")
 s1.display()
 s2.display()
+# try:
+#     s1.set_marks(189)                 this raises an error
+# except ValueError as Error:                   
+#     print(Error)
 s1.set_marks(89)
 s2.set_marks(90)
 print("Marks of s1 are :",s1.get_marks())
@@ -72,6 +78,8 @@ for student in dept.students:
 #         return self.__marks
 
 #     def set_marks(self,marks):
+#         if marks < 0 or marks > 100:
+#             raise ValueError ("Marks should be in the range 1 to 100")
 #         self.__marks=marks
 
 # class Department:
@@ -85,8 +93,12 @@ for student in dept.students:
 # s1.display()
 # s2=Student(102,"Siddhi")
 # s2.display()
-# s1.set_marks(80)
+# s1.set_marks(120)
 # print("Marks of student 1:",s1.get_marks())
+# # try:
+# #     s1.set_marks(120)                 this raises an error
+# # except ValueError as Error:
+# #     print(Error)
 
 # dept= Department()
 # dept.add_student(s2)
