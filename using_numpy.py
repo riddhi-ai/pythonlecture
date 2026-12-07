@@ -34,3 +34,16 @@ print(marks[0]) #marks of first student
 print(marks[:,1]) #of column 1 / marks of second subject
 print(marks[1,2]) # marks of second student's third subject
 print(marks[0:2,:])# marks of 1st two students
+
+#basic mathematical operations
+print(marks+5)
+print( marks *2)
+print(marks - 5)
+print(marks / 2)
+
+#Aggregation functions
+print(marks.sum())
+print(marks.mean())
+print(marks.min())
+print(marks.max())
+print()
