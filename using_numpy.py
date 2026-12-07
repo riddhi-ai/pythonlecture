@@ -46,4 +46,7 @@ print(marks.sum())
 print(marks.mean())
 print(marks.min())
 print(marks.max())
-print()
+
+#Axis operation
+print(marks.mean(axis=0)) #subject wise average
+print(marks.mean(axis=1)) #Student wise average
