@@ -27,3 +27,4 @@ print(df)
 #Rename a column
 df.drop(columns=["Average"],inplace=True)
 print(df)
+

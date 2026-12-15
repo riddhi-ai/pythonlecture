@@ -82,3 +82,7 @@ print(df)
 
 df = df.drop_duplicates(subset=["Name"])
 print(df)
+
+
+# df["Revenue"]=df[Quantity]*df["Price"]
+# print(df)
