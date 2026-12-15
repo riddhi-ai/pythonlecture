@@ -1,0 +1,21 @@
+OrderID,Product,Category,Quantity,Price
+101,Wireless Mouse,Electronics,3,25.99
+102,Mechanical Keyboard,Electronics,1,89.5
+103,USB-C Hub,Electronics,2,34
+104,27-inch Monitor,Electronics,1,249.99
+105,Laptop Stand,Office Supplies,4,29.95
+106,Ergonomic Office Chair,Furniture,1,199
+107,Standing Desk Mat,Office Supplies,2,39.99
+108,Notebook Set,Stationery,10,12.5
+109,Gel Pens (12-Pack),Stationery,6,8.99
+110,Desk Organizer,Office Supplies,3,18.75
+111,Bluetooth Speaker,Electronics,2,45
+112,Noise-Cancelling Headphones,Electronics,1,149.99
+113,Webcam 1080p,Electronics,2,59.95
+114,LED Desk Lamp,Furniture,3,32.5
+115,Whiteboard Markers,Stationery,8,7.49
+116,File Folders (24-Pack),Stationery,5,14.25
+117,Portable SSD 1TB,Electronics,1,109
+118,Surge Protector,Electronics,4,22
+119,Monitor Riser,Furniture,2,27.99
+120,Cable Management Box,Office Supplies,5,16.5
